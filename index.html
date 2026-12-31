@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Wedding Invitation</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #fff8f7;
+  color: #79535c;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+
+section {
+  padding: 85px 20px;
+}
+
+.cover {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(145deg, #ffe1e8, #fffaf6);
+}
+
+.flowers {
+  font-size: 45px;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: clamp(42px, 9vw, 75px);
+  font-weight: normal;
+  color: #b76e79;
+  margin: 20px 0;
+}
+
+h2 {
+  color: #b76e79;
+  font-size: 34px;
+  font-weight: normal;
+}
+
+.subtitle {
+  letter-spacing: 4px;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+button, .button {
+  background: #c98798;
+  color: white;
+  border: none;
+  padding: 16px 35px;
+  border-radius: 40px;
+  font-size: 15px;
+  cursor: pointer;
+  margin-top: 35px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+button:hover, .button:hover {
+  background: #ae697b;
+}
+
+.details {
+  background: #ffffff;
+}
+
+.card {
+  background: #fff1f3;
+  padding: 45px 25px;
+  border-radius: 20px;
+  max-width: 550px;
+  margin: auto;
+  border: 1px solid #f2cbd4;
+  line-height: 2;
+}
+
+.names {
+  font-size: clamp(35px, 8vw, 58px);
+  color: #b76e79;
+  line-height: 1.4;
+}
+
+.venue {
+  background: #fce8ed;
+}
+
+.countdown {
+  font-size: 26px;
+  color: #b76e79;
+  margin-top: 25px;
+}
+
+footer {
+  padding: 40px;
+  background: #f5dce2;
+  font-style: italic;
+}
+
+.hidden {
+  display: none;
+}
+
+.reveal {
+  animation: appear 1.2s ease;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section class="cover" id="cover">
+  <div class="flowers">🌸 🌷 🌸</div>
+
+  <p class="subtitle">Together with our families</p>
+
+  <h1>You're Invited</h1>
+
+  <p>To celebrate a beautiful beginning</p>
+
+  <button onclick="openInvitation()">
+    Open Invitation 💌
+  </button>
+</section>
+
+<main id="invitation" class="hidden">
+
+<section class="details">
+  <div class="flowers">🌷 🌸 🌷</div>
+
+  <p class="subtitle">The Wedding Celebration Of</p>
+
+  <h1 class="names">
+    Bride's Name
+    <br>&amp;<br>
+    Groom's Name
+  </h1>
+
+  <p>Two hearts, one beautiful journey.</p>
+
+  <div class="card">
+    <h2>Save the Date</h2>
+
+    <p>Wedding Date</p>
+
+    <p>Wedding Time</p>
+
+    <p>With love and blessings,<br>
+    we invite you to celebrate with us.</p>
+  </div>
+</section>
+
+<section class="venue">
+  <div class="flowers">🌸</div>
+
+  <h2>The Wedding Venue</h2>
+
+  <p>Venue Name</p>
+
+  <p>Full Venue Address</p>
+
+  <a class="button"
+     href="https://maps.google.com"
+     target="_blank"
+     rel="noopener noreferrer">
+    View Location 📍
+  </a>
+</section>
+
+<section>
+  <div class="flowers">🌷</div>
+
+  <h2>Counting Down to Forever</h2>
+
+  <p>Every moment brings us closer!</p>
+
+  <div class="countdown" id="countdown">
+    Wedding date coming soon
+  </div>
+</section>
+
+<footer>
+  Made with love 🌸
+  <br><br>
+  We can't wait to celebrate with you!
+</footer>
+
+</main>
+
+<script>
+function openInvitation() {
+  document.getElementById("cover").style.display = "none";
+
+  const invitation = document.getElementById("invitation");
+
+  invitation.classList.remove("hidden");
+  invitation.classList.add("reveal");
+
+  window.scrollTo(0, 0);
+}
+
+// Replace this date with the actual wedding date.
+// Format: YYYY-MM-DDTHH:MM:SS
+const weddingDate = "";
+
+function updateCountdown() {
+  if (!weddingDate) return;
+
+  const target = new Date(weddingDate).getTime();
+  const now = new Date().getTime();
+  const difference = target - now;
+
+  if (!Number.isFinite(target)) return;
+
+  if (difference <= 0) {
+    document.getElementById("countdown").innerHTML =
+      "The beautiful day is here! 🌸";
+    return;
+  }
+
+  const days = Math.floor(difference / 86400000);
+  const hours = Math.floor((difference / 3600000) % 24);
+  const minutes = Math.floor((difference / 60000) % 60);
+
+  document.getElementById("countdown").innerHTML =
+    days + " Days · " +
+    hours + " Hours · " +
+    minutes + " Minutes";
+}
+
+updateCountdown();
+setInterval(updateCountdown, 60000);
+</script>
+
+</body>
+</html>
