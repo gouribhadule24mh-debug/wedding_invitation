@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Wedding Invitation</title>
 
 <style>
@@ -16,121 +16,162 @@ html {
 
 body {
   margin: 0;
-  color: #484537;
-  background: #faf7ef;
+  background: #faf7f0;
+  color: #48483d;
   font-family: Georgia, serif;
   text-align: center;
 }
 
 .cover {
+  min-height: 100vh;
   min-height: 100svh;
-  padding: 45px 24px;
   display: flex;
   align-items: center;
   justify-content: center;
-  position: relative;
-  overflow: hidden;
- background-image: url("FLOWER.png");
- background-position: center;
- background-size: 100% 100%;
- background-repeat: no-repeat;
- background-color: #faf7ef;
+  padding: 45px 20px;
+  background: #faf7f0;
 }
 
-.frame {
+.invitation-frame {
   width: 100%;
   max-width: 650px;
-  padding: 55px 20px;
-  border: 1px solid #c8a86c;
+  padding: 55px 35px;
+  border: 1px solid #c9ad7b;
+  background: #fffdf8;
   position: relative;
-  z-index: 1;
 }
 
 .ganpati {
-  width: 95px;
-  height: 95px;
+  display: block;
+  width: 85px;
+  height: 85px;
   object-fit: contain;
-  margin-bottom: 12px;
+  margin: 0 auto 15px;
 }
 
 .blessing {
-  color: #a47a39;
+  color: #a48149;
   font-size: 19px;
+  margin: 15px 0 30px;
 }
 
 .small {
   font-size: 12px;
-  letter-spacing: 3px;
+  letter-spacing: 2px;
   line-height: 2;
   text-transform: uppercase;
 }
 
 h1 {
-  color: #626a4d;
-  font-size: clamp(40px, 9vw, 70px);
-  font-weight: normal;
+  font-size: clamp(38px, 8vw, 65px);
   font-style: italic;
-  margin: 25px 0;
+  font-weight: normal;
+  color: #667153;
+  margin: 30px 0;
 }
 
 h2 {
-  color: #9d783e;
-  font-size: 35px;
+  color: #a48149;
+  font-size: clamp(28px, 5vw, 39px);
   font-weight: normal;
+  margin: 20px 0 30px;
 }
 
 .names {
-  font-size: clamp(42px, 9vw, 68px);
-  color: #65704e;
-  line-height: 1.5;
+  font-size: clamp(35px, 7vw, 58px);
+  color: #667153;
   font-style: italic;
-}
-
-.ornament {
-  color: #ba975c;
-  font-size: 26px;
-  margin: 22px;
+  line-height: 1.5;
+  margin: 30px 0;
 }
 
 button, .button {
   display: inline-block;
-  margin-top: 30px;
-  padding: 16px 35px;
-  border: 1px solid #b89b65;
-  border-radius: 40px;
-  background: #697354;
+  background: #667153;
   color: white;
+  border: 1px solid #c9ad7b;
+  border-radius: 35px;
+  padding: 16px 32px;
   font-family: Georgia, serif;
   font-size: 16px;
   cursor: pointer;
   text-decoration: none;
+  margin-top: 25px;
 }
 
 button:hover, .button:hover {
-  background: #505b3d;
+  background: #4f5c3d;
 }
 
-section.details {
-  padding: 90px 22px;
-  background-image: url("FLOWER.png");
-  background-position: center;
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-  background-color: #fffdf8;
+.floral-section {
+  padding: 70px 20px;
+  background: #faf7f0;
 }
 
-.card {
-  max-width: 550px;
-  margin: 30px auto;
-  padding: 45px 25px;
-  border: 1px solid #d6bd94;
-  background: #faf7ef;
-  line-height: 2.2;
+.floral-card {
+  max-width: 680px;
+  margin: auto;
+  padding: 65px 45px;
+  border: 1px solid #d7bf96;
+  background: #fffdf8;
+}
+
+.floral-heading {
+  margin-bottom: 25px;
+}
+
+.floral-section p {
+  line-height: 2;
+}
+
+.date-card {
+  background: #f8f5ed;
+  padding: 35px 20px;
+  margin: 35px auto 0;
+  max-width: 500px;
+  border: 1px solid #d7bf96;
 }
 
 .venue {
-  padding: 90px 22px;
-  background: #f2eee5;
+  padding: 90px 20px;
+  background: #f0ece2;
+}
+
+.venue-card {
+  max-width: 600px;
+  margin: auto;
+  padding: 55px 30px;
+  background: #fffdf8;
+  border: 1px solid #d7bf96;
+}
+
+.venue p {
+  line-height: 2;
+}
+
+.closing {
+  padding: 80px 20px;
+  background: #faf7f0;
+}
+
+.closing-card {
+  max-width: 650px;
+  margin: auto;
+  padding: 55px 30px;
+  border: 1px solid #d7bf96;
+  background: #fffdf8;
+}
+
+.closing p {
+  line-height: 2;
+}
+
+footer {
+  padding: 40px 20px;
+  background: #eae6db;
+  color: #667153;
+  font-style: italic;
+  line-height: 2;
 }
 
 .hidden {
@@ -138,7 +179,7 @@ section.details {
 }
 
 .fade {
-  animation: fadeIn 1.4s ease;
+  animation: fadeIn 1s ease;
 }
 
 @keyframes fadeIn {
@@ -146,50 +187,25 @@ section.details {
     opacity: 0;
     transform: translateY(20px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
   }
 }
 
-.floral {
-  position: absolute;
-  width: 210px;
-  height: 210px;
-  pointer-events: none;
-  opacity: .65;
-  background:
-    radial-gradient(ellipse at 45% 25%, #dba8b6 0 12%, transparent 13%),
-    radial-gradient(ellipse at 65% 45%, #edc9bc 0 14%, transparent 15%),
-    radial-gradient(ellipse at 28% 55%, #c6cba9 0 16%, transparent 17%),
-    radial-gradient(ellipse at 70% 78%, #d6c0db 0 12%, transparent 13%);
-  filter: blur(8px);
-}
-
-.top-flower {
-  top: -65px;
-  right: -55px;
-}
-
-.bottom-flower {
-  bottom: -65px;
-  left: -55px;
-}
-
-footer {
-  padding: 45px 20px;
-  background: #eae6db;
-  font-style: italic;
-  color: #697354;
-}
-
-@media (max-width: 480px) {
-  .frame {
-    padding: 45px 14px;
+@media (max-width: 600px) {
+  .invitation-frame,
+  .floral-card,
+  .venue-card,
+  .closing-card {
+    padding: 45px 22px;
   }
 
-  .cover {
-    padding: 18px;
+  .floral-section,
+  .venue,
+  .closing {
+    padding: 45px 15px;
   }
 }
 </style>
@@ -199,23 +215,17 @@ footer {
 
 <section class="cover" id="cover">
 
-  <div class="floral top-flower"></div>
-  <div class="floral bottom-flower"></div>
-
-  <div class="frame">
+  <div class="invitation-frame">
 
     <img
-      src="ganpati.png"
+      src="ganpati.png.png"
       class="ganpati"
-      alt="Golden Ganpati"
-      onerror="this.style.display='none'"
+      alt="Ganpati"
     >
 
-    <div class="blessing">
+    <p class="blessing">
       ॥ श्री गणेशाय नमः ॥
-    </div>
-
-    <div class="ornament">❦</div>
+    </p>
 
     <p class="small">
       Together with our families
@@ -234,12 +244,10 @@ footer {
       Groom's Name
     </div>
 
-    <p>
-      A beautiful beginning to forever
-    </p>
+    <p>A beautiful beginning to forever</p>
 
     <button onclick="openInvitation()">
-      Open Invitation →
+      Open Invitation
     </button>
 
   </div>
@@ -247,42 +255,44 @@ footer {
 
 <main id="invitation" class="hidden">
 
-  <section class="details">
+  <section class="floral-section">
 
-    <div class="blessing">
-      ॥ श्री गणेशाय नमः ॥
-    </div>
+    <div class="floral-card">
 
-    <h2>With Love & Blessings</h2>
+      <p class="blessing">
+        ॥ श्री गणेशाय नमः ॥
+      </p>
 
-    <p>
-      Two hearts, two families,
-      one beautiful journey.
-    </p>
-
-    <div class="names">
-      Bride's Name
-      <br>&amp;<br>
-      Groom's Name
-    </div>
-
-    <div class="card">
-
-      <p class="small">The Wedding Ceremony</p>
-
-      <h2>Save the Date</h2>
-
-      <p>Wedding Date</p>
-
-      <p>Wedding Time</p>
-
-      <div class="ornament">❦</div>
+      <h2>With Love &amp; Blessings</h2>
 
       <p>
-        Your presence and blessings
-        will make our celebration
-        truly special.
+        Two hearts, two families,
+        one beautiful journey.
       </p>
+
+      <div class="names">
+        Bride's Name
+        <br>&amp;<br>
+        Groom's Name
+      </div>
+
+      <div class="date-card">
+
+        <p class="small">The Wedding Ceremony</p>
+
+        <h2>Save the Date</h2>
+
+        <p>Wedding Date</p>
+
+        <p>Wedding Time</p>
+
+        <p>
+          Your presence and blessings
+          will make our celebration
+          truly special.
+        </p>
+
+      </div>
 
     </div>
 
@@ -290,47 +300,53 @@ footer {
 
   <section class="venue">
 
-    <p class="small">Join Us At</p>
+    <div class="venue-card">
 
-    <h2>The Wedding Venue</h2>
+      <p class="small">Join Us At</p>
 
-    <p>Venue Name</p>
+      <h2>The Wedding Venue</h2>
 
-    <p>Complete Venue Address</p>
+      <p>Venue Name</p>
 
-    <a
-      class="button"
-      href="https://maps.google.com"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
-      View Location →
-    </a>
+      <p>Complete Venue Address</p>
+
+      <a
+        class="button"
+        href="https://maps.google.com"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        View Location
+      </a>
+
+    </div>
 
   </section>
 
-  <section class="details">
+  <section class="closing">
 
-    <div class="ornament">❦</div>
+    <div class="closing-card">
 
-    <h2>A Celebration of Love</h2>
+      <h2>A Celebration of Love</h2>
 
-    <p>
-      With the blessings of our elders
-      and the love of our families,
-      we begin our forever.
-    </p>
+      <p>
+        With the blessings of our elders
+        and the love of our families,
+        we begin our forever.
+      </p>
 
-    <p>
-      We look forward to celebrating
-      this beautiful occasion with you.
-    </p>
+      <p>
+        We look forward to celebrating
+        this beautiful occasion with you.
+      </p>
+
+    </div>
 
   </section>
 
   <footer>
     With love and warm wishes
-    <br><br>
+    <br>
     We can't wait to celebrate with you!
   </footer>
 
@@ -351,5 +367,3 @@ function openInvitation() {
 
 </body>
 </html>
-
-
