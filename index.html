@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Our Wedding Invitation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wedding Invitation</title>
 
 <style>
 * {
@@ -16,118 +16,175 @@ html {
 
 body {
   margin: 0;
-  background: #fff8f7;
-  color: #79535c;
+  color: #484537;
+  background: #faf7ef;
   font-family: Georgia, serif;
   text-align: center;
 }
 
-section {
-  padding: 85px 20px;
-}
-
 .cover {
-  min-height: 100vh;
+  min-height: 100svh;
+  padding: 45px 24px;
   display: flex;
-  flex-direction: column;
-  justify-content: center;
   align-items: center;
-  background: linear-gradient(145deg, #ffe1e8, #fffaf6);
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 100% 12%, #e6bac3 0%, transparent 28%),
+    radial-gradient(ellipse at 0% 95%, #e8d5de 0%, transparent 30%),
+    #faf7ef;
 }
 
-.flowers {
-  font-size: 45px;
-  margin-bottom: 25px;
+.frame {
+  width: 100%;
+  max-width: 650px;
+  padding: 55px 20px;
+  border: 1px solid #c8a86c;
+  position: relative;
+  z-index: 1;
 }
 
-h1 {
-  font-size: clamp(42px, 9vw, 75px);
-  font-weight: normal;
-  color: #b76e79;
-  margin: 20px 0;
+.ganpati {
+  width: 95px;
+  height: 95px;
+  object-fit: contain;
+  margin-bottom: 12px;
 }
 
-h2 {
-  color: #b76e79;
-  font-size: 34px;
-  font-weight: normal;
+.blessing {
+  color: #a47a39;
+  font-size: 19px;
 }
 
-.subtitle {
-  letter-spacing: 4px;
-  font-size: 13px;
+.small {
+  font-size: 12px;
+  letter-spacing: 3px;
+  line-height: 2;
   text-transform: uppercase;
 }
 
-button, .button {
-  background: #c98798;
-  color: white;
-  border: none;
-  padding: 16px 35px;
-  border-radius: 40px;
-  font-size: 15px;
-  cursor: pointer;
-  margin-top: 35px;
-  text-decoration: none;
-  display: inline-block;
+h1 {
+  color: #626a4d;
+  font-size: clamp(40px, 9vw, 70px);
+  font-weight: normal;
+  font-style: italic;
+  margin: 25px 0;
 }
 
-button:hover, .button:hover {
-  background: #ae697b;
-}
-
-.details {
-  background: #ffffff;
-}
-
-.card {
-  background: #fff1f3;
-  padding: 45px 25px;
-  border-radius: 20px;
-  max-width: 550px;
-  margin: auto;
-  border: 1px solid #f2cbd4;
-  line-height: 2;
+h2 {
+  color: #9d783e;
+  font-size: 35px;
+  font-weight: normal;
 }
 
 .names {
-  font-size: clamp(35px, 8vw, 58px);
-  color: #b76e79;
-  line-height: 1.4;
+  font-size: clamp(42px, 9vw, 68px);
+  color: #65704e;
+  line-height: 1.5;
+  font-style: italic;
+}
+
+.ornament {
+  color: #ba975c;
+  font-size: 26px;
+  margin: 22px;
+}
+
+button, .button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 16px 35px;
+  border: 1px solid #b89b65;
+  border-radius: 40px;
+  background: #697354;
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+button:hover, .button:hover {
+  background: #505b3d;
+}
+
+section.details {
+  padding: 90px 22px;
+  background: #fffdf8;
+}
+
+.card {
+  max-width: 550px;
+  margin: 30px auto;
+  padding: 45px 25px;
+  border: 1px solid #d6bd94;
+  background: #faf7ef;
+  line-height: 2.2;
 }
 
 .venue {
-  background: #fce8ed;
-}
-
-.countdown {
-  font-size: 26px;
-  color: #b76e79;
-  margin-top: 25px;
-}
-
-footer {
-  padding: 40px;
-  background: #f5dce2;
-  font-style: italic;
+  padding: 90px 22px;
+  background: #f2eee5;
 }
 
 .hidden {
   display: none;
 }
 
-.reveal {
-  animation: appear 1.2s ease;
+.fade {
+  animation: fadeIn 1.4s ease;
 }
 
-@keyframes appear {
+@keyframes fadeIn {
   from {
     opacity: 0;
-    transform: translateY(25px);
+    transform: translateY(20px);
   }
   to {
     opacity: 1;
     transform: translateY(0);
+  }
+}
+
+.floral {
+  position: absolute;
+  width: 210px;
+  height: 210px;
+  pointer-events: none;
+  opacity: .65;
+  background:
+    radial-gradient(ellipse at 45% 25%, #dba8b6 0 12%, transparent 13%),
+    radial-gradient(ellipse at 65% 45%, #edc9bc 0 14%, transparent 15%),
+    radial-gradient(ellipse at 28% 55%, #c6cba9 0 16%, transparent 17%),
+    radial-gradient(ellipse at 70% 78%, #d6c0db 0 12%, transparent 13%);
+  filter: blur(8px);
+}
+
+.top-flower {
+  top: -65px;
+  right: -55px;
+}
+
+.bottom-flower {
+  bottom: -65px;
+  left: -55px;
+}
+
+footer {
+  padding: 45px 20px;
+  background: #eae6db;
+  font-style: italic;
+  color: #697354;
+}
+
+@media (max-width: 480px) {
+  .frame {
+    padding: 45px 14px;
+  }
+
+  .cover {
+    padding: 18px;
   }
 }
 </style>
@@ -136,80 +193,141 @@ footer {
 <body>
 
 <section class="cover" id="cover">
-  <div class="flowers">🌸 🌷 🌸</div>
 
-  <p class="subtitle">Together with our families</p>
+  <div class="floral top-flower"></div>
+  <div class="floral bottom-flower"></div>
 
-  <h1>You're Invited</h1>
+  <div class="frame">
 
-  <p>To celebrate a beautiful beginning</p>
+    <img
+      src="ganpati.png"
+      class="ganpati"
+      alt="Golden Ganpati"
+      onerror="this.style.display='none'"
+    >
 
-  <button onclick="openInvitation()">
-    Open Invitation 💌
-  </button>
+    <div class="blessing">
+      ॥ श्री गणेशाय नमः ॥
+    </div>
+
+    <div class="ornament">❦</div>
+
+    <p class="small">
+      Together with our families
+    </p>
+
+    <h1>Wedding Invitation</h1>
+
+    <p class="small">
+      We joyfully invite you to celebrate
+      the wedding of
+    </p>
+
+    <div class="names">
+      Bride's Name
+      <br>&amp;<br>
+      Groom's Name
+    </div>
+
+    <p>
+      A beautiful beginning to forever
+    </p>
+
+    <button onclick="openInvitation()">
+      Open Invitation →
+    </button>
+
+  </div>
 </section>
 
 <main id="invitation" class="hidden">
 
-<section class="details">
-  <div class="flowers">🌷 🌸 🌷</div>
+  <section class="details">
 
-  <p class="subtitle">The Wedding Celebration Of</p>
+    <div class="blessing">
+      ॥ श्री गणेशाय नमः ॥
+    </div>
 
-  <h1 class="names">
-    Bride's Name
-    <br>&amp;<br>
-    Groom's Name
-  </h1>
+    <h2>With Love & Blessings</h2>
 
-  <p>Two hearts, one beautiful journey.</p>
+    <p>
+      Two hearts, two families,
+      one beautiful journey.
+    </p>
 
-  <div class="card">
-    <h2>Save the Date</h2>
+    <div class="names">
+      Bride's Name
+      <br>&amp;<br>
+      Groom's Name
+    </div>
 
-    <p>Wedding Date</p>
+    <div class="card">
 
-    <p>Wedding Time</p>
+      <p class="small">The Wedding Ceremony</p>
 
-    <p>With love and blessings,<br>
-    we invite you to celebrate with us.</p>
-  </div>
-</section>
+      <h2>Save the Date</h2>
 
-<section class="venue">
-  <div class="flowers">🌸</div>
+      <p>Wedding Date</p>
 
-  <h2>The Wedding Venue</h2>
+      <p>Wedding Time</p>
 
-  <p>Venue Name</p>
+      <div class="ornament">❦</div>
 
-  <p>Full Venue Address</p>
+      <p>
+        Your presence and blessings
+        will make our celebration
+        truly special.
+      </p>
 
-  <a class="button"
-     href="https://maps.google.com"
-     target="_blank"
-     rel="noopener noreferrer">
-    View Location 📍
-  </a>
-</section>
+    </div>
 
-<section>
-  <div class="flowers">🌷</div>
+  </section>
 
-  <h2>Counting Down to Forever</h2>
+  <section class="venue">
 
-  <p>Every moment brings us closer!</p>
+    <p class="small">Join Us At</p>
 
-  <div class="countdown" id="countdown">
-    Wedding date coming soon
-  </div>
-</section>
+    <h2>The Wedding Venue</h2>
 
-<footer>
-  Made with love 🌸
-  <br><br>
-  We can't wait to celebrate with you!
-</footer>
+    <p>Venue Name</p>
+
+    <p>Complete Venue Address</p>
+
+    <a
+      class="button"
+      href="https://maps.google.com"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      View Location →
+    </a>
+
+  </section>
+
+  <section class="details">
+
+    <div class="ornament">❦</div>
+
+    <h2>A Celebration of Love</h2>
+
+    <p>
+      With the blessings of our elders
+      and the love of our families,
+      we begin our forever.
+    </p>
+
+    <p>
+      We look forward to celebrating
+      this beautiful occasion with you.
+    </p>
+
+  </section>
+
+  <footer>
+    With love and warm wishes
+    <br><br>
+    We can't wait to celebrate with you!
+  </footer>
 
 </main>
 
@@ -220,42 +338,10 @@ function openInvitation() {
   const invitation = document.getElementById("invitation");
 
   invitation.classList.remove("hidden");
-  invitation.classList.add("reveal");
+  invitation.classList.add("fade");
 
   window.scrollTo(0, 0);
 }
-
-// Replace this date with the actual wedding date.
-// Format: YYYY-MM-DDTHH:MM:SS
-const weddingDate = "";
-
-function updateCountdown() {
-  if (!weddingDate) return;
-
-  const target = new Date(weddingDate).getTime();
-  const now = new Date().getTime();
-  const difference = target - now;
-
-  if (!Number.isFinite(target)) return;
-
-  if (difference <= 0) {
-    document.getElementById("countdown").innerHTML =
-      "The beautiful day is here! 🌸";
-    return;
-  }
-
-  const days = Math.floor(difference / 86400000);
-  const hours = Math.floor((difference / 3600000) % 24);
-  const minutes = Math.floor((difference / 60000) % 60);
-
-  document.getElementById("countdown").innerHTML =
-    days + " Days · " +
-    hours + " Hours · " +
-    minutes + " Minutes";
-}
-
-updateCountdown();
-setInterval(updateCountdown, 60000);
 </script>
 
 </body>
