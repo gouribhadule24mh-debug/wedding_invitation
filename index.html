@@ -1,11 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Wedding Invitation</title>
 
 <style>
+
+/* BASIC SETTINGS */
+
 * {
   box-sizing: border-box;
 }
@@ -16,211 +21,326 @@ html {
 
 body {
   margin: 0;
-  background: #faf7f0;
-  color: #48483d;
-  font-family: Georgia, serif;
+  background: #faf6ee;
+  color: #49483d;
+  font-family: Georgia, "Times New Roman", serif;
   text-align: center;
 }
+
+/* LOTUS BACKGROUND */
+
+.lotus-background {
+  background-color: #faf6ee;
+
+  background-image: url("FLOWER.jpg");
+
+  background-position: center center;
+
+  background-size: contain;
+
+  background-repeat: no-repeat;
+}
+
+/* OPENING PAGE */
 
 .cover {
   min-height: 100vh;
   min-height: 100svh;
+
   display: flex;
   align-items: center;
   justify-content: center;
+
   padding: 45px 20px;
-  background: #faf7f0;
 }
+
+/* ELEGANT INVITATION CARD */
 
 .invitation-frame {
   width: 100%;
-  max-width: 650px;
+  max-width: 600px;
+
   padding: 55px 35px;
+
+  background: rgba(255, 253, 248, 0.96);
+
   border: 1px solid #c9ad7b;
-  background: #fffdf8;
-  position: relative;
+
+  box-shadow: 0 8px 35px rgba(95, 79, 54, 0.08);
 }
+
+/* GANPATI LOGO */
 
 .ganpati {
   display: block;
-  width: 85px;
-  height: 85px;
+
+  width: 90px;
+  height: 90px;
+
   object-fit: contain;
+
   margin: 0 auto 15px;
 }
 
+/* GANPATI BLESSING */
+
 .blessing {
   color: #a48149;
-  font-size: 19px;
+
+  font-size: 20px;
+
   margin: 15px 0 30px;
 }
 
+/* SMALL ELEGANT TEXT */
+
 .small {
   font-size: 12px;
+
   letter-spacing: 2px;
+
   line-height: 2;
+
   text-transform: uppercase;
 }
 
+/* HEADINGS */
+
 h1 {
-  font-size: clamp(38px, 8vw, 65px);
-  font-style: italic;
+  font-size: clamp(36px, 7vw, 62px);
+
   font-weight: normal;
+
+  font-style: italic;
+
   color: #667153;
+
   margin: 30px 0;
 }
 
 h2 {
-  color: #a48149;
-  font-size: clamp(28px, 5vw, 39px);
+  font-size: clamp(28px, 5vw, 40px);
+
   font-weight: normal;
+
+  color: #a48149;
+
   margin: 20px 0 30px;
 }
 
+/* BRIDE AND GROOM NAMES */
+
 .names {
   font-size: clamp(35px, 7vw, 58px);
-  color: #667153;
+
   font-style: italic;
+
+  color: #667153;
+
   line-height: 1.5;
+
   margin: 30px 0;
 }
 
-button, .button {
+/* BUTTONS */
+
+button,
+.button {
   display: inline-block;
+
   background: #667153;
+
   color: white;
+
   border: 1px solid #c9ad7b;
+
   border-radius: 35px;
-  padding: 16px 32px;
+
+  padding: 16px 35px;
+
   font-family: Georgia, serif;
+
   font-size: 16px;
+
   cursor: pointer;
+
   text-decoration: none;
+
   margin-top: 25px;
+
+  transition: 0.3s;
 }
 
-button:hover, .button:hover {
+button:hover,
+.button:hover {
   background: #4f5c3d;
 }
 
-.floral-section {
-  padding: 70px 20px;
-  background: #faf7f0;
+/* WEDDING DETAILS */
+
+.wedding-section {
+  padding: 90px 20px;
+
+  background: #faf6ee;
 }
 
-.floral-card {
-  max-width: 680px;
+/* BEAUTIFUL IVORY CARD */
+
+.wedding-card {
+  max-width: 650px;
+
   margin: auto;
-  padding: 65px 45px;
-  border: 1px solid #d7bf96;
+
+  padding: 60px 40px;
+
   background: #fffdf8;
+
+  border: 1px solid #d7bf96;
+
+  box-shadow: 0 8px 30px rgba(0,0,0,0.05);
 }
 
-.floral-heading {
-  margin-bottom: 25px;
-}
-
-.floral-section p {
+.wedding-card p {
   line-height: 2;
 }
 
+/* SAVE THE DATE */
+
 .date-card {
   background: #f8f5ed;
-  padding: 35px 20px;
-  margin: 35px auto 0;
+
+  padding: 40px 25px;
+
+  margin: 40px auto 0;
+
   max-width: 500px;
+
   border: 1px solid #d7bf96;
 }
 
-.venue {
+/* VENUE SECTION */
+
+.venue-section {
   padding: 90px 20px;
+
   background: #f0ece2;
 }
 
 .venue-card {
-  max-width: 600px;
+  max-width: 650px;
+
   margin: auto;
-  padding: 55px 30px;
+
+  padding: 65px 35px;
+
   background: #fffdf8;
+
   border: 1px solid #d7bf96;
 }
 
-.venue p {
+.venue-card p {
   line-height: 2;
 }
 
-.closing {
-  padding: 80px 20px;
-  background: #faf7f0;
+/* CLOSING SECTION */
+
+.closing-section {
+  padding: 90px 20px;
+
+  background: #faf6ee;
 }
 
 .closing-card {
   max-width: 650px;
+
   margin: auto;
-  padding: 55px 30px;
-  border: 1px solid #d7bf96;
+
+  padding: 65px 40px;
+
   background: #fffdf8;
+
+  border: 1px solid #d7bf96;
 }
 
-.closing p {
+.closing-card p {
   line-height: 2;
 }
+
+/* FOOTER */
 
 footer {
-  padding: 40px 20px;
+  padding: 45px 20px;
+
   background: #eae6db;
+
   color: #667153;
+
   font-style: italic;
+
   line-height: 2;
 }
+
+/* HIDE INVITATION INITIALLY */
 
 .hidden {
   display: none;
 }
 
+/* OPENING ANIMATION */
+
 .fade {
-  animation: fadeIn 1s ease;
+  animation: fadeIn 1.2s ease;
 }
 
 @keyframes fadeIn {
+
   from {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(25px);
   }
 
   to {
     opacity: 1;
     transform: translateY(0);
   }
+
 }
+
+/* MOBILE DESIGN */
 
 @media (max-width: 600px) {
+
   .invitation-frame,
-  .floral-card,
+  .wedding-card,
   .venue-card,
   .closing-card {
-    padding: 45px 22px;
+    padding: 40px 22px;
   }
 
-  .floral-section,
-  .venue,
-  .closing {
+  .cover,
+  .wedding-section,
+  .venue-section,
+  .closing-section {
     padding: 45px 15px;
   }
+
 }
+
 </style>
 </head>
 
 <body>
 
-<section class="cover" id="cover">
+<!-- OPENING INVITATION -->
+
+<section class="cover lotus-background" id="cover">
 
   <div class="invitation-frame">
 
     <img
-      src="ganpati.png.png"
+      src="ganpati.png"
       class="ganpati"
-      alt="Ganpati"
+      alt="Lord Ganpati"
     >
 
     <p class="blessing">
@@ -228,141 +348,198 @@ footer {
     </p>
 
     <p class="small">
-      Together with our families
+      Together With Our Families
     </p>
 
-    <h1>Wedding Invitation</h1>
+    <h1>
+      Wedding Invitation
+    </h1>
 
     <p class="small">
-      We joyfully invite you to celebrate
-      the wedding of
+      We Joyfully Invite You To Celebrate
+      The Wedding Of
     </p>
 
     <div class="names">
       Bride's Name
-      <br>&amp;<br>
+      <br>
+      &amp;
+      <br>
       Groom's Name
     </div>
 
-    <p>A beautiful beginning to forever</p>
+    <p>
+      A Beautiful Beginning To Forever
+    </p>
 
     <button onclick="openInvitation()">
       Open Invitation
     </button>
 
   </div>
+
 </section>
+
+
+<!-- MAIN INVITATION -->
 
 <main id="invitation" class="hidden">
 
-  <section class="floral-section">
 
-    <div class="floral-card">
+<!-- WEDDING DETAILS -->
 
-      <p class="blessing">
-        ॥ श्री गणेशाय नमः ॥
-      </p>
+<section class="wedding-section">
 
-      <h2>With Love &amp; Blessings</h2>
+  <div class="wedding-card">
 
-      <p>
-        Two hearts, two families,
-        one beautiful journey.
-      </p>
+    <p class="blessing">
+      ॥ श्री गणेशाय नमः ॥
+    </p>
 
-      <div class="names">
-        Bride's Name
-        <br>&amp;<br>
-        Groom's Name
-      </div>
+    <h2>
+      With Love &amp; Blessings
+    </h2>
 
-      <div class="date-card">
+    <p>
+      Two hearts, two families,
+      one beautiful journey.
+    </p>
 
-        <p class="small">The Wedding Ceremony</p>
-
-        <h2>Save the Date</h2>
-
-        <p>Wedding Date</p>
-
-        <p>Wedding Time</p>
-
-        <p>
-          Your presence and blessings
-          will make our celebration
-          truly special.
-        </p>
-
-      </div>
-
+    <div class="names">
+      Bride's Name
+      <br>
+      &amp;
+      <br>
+      Groom's Name
     </div>
 
-  </section>
 
-  <section class="venue">
+    <!-- SAVE THE DATE -->
 
-    <div class="venue-card">
+    <div class="date-card">
 
-      <p class="small">Join Us At</p>
+      <p class="small">
+        The Wedding Ceremony
+      </p>
 
-      <h2>The Wedding Venue</h2>
-
-      <p>Venue Name</p>
-
-      <p>Complete Venue Address</p>
-
-      <a
-        class="button"
-        href="https://maps.google.com"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        View Location
-      </a>
-
-    </div>
-
-  </section>
-
-  <section class="closing">
-
-    <div class="closing-card">
-
-      <h2>A Celebration of Love</h2>
+      <h2>
+        Save The Date
+      </h2>
 
       <p>
-        With the blessings of our elders
-        and the love of our families,
-        we begin our forever.
+        Wedding Date
       </p>
 
       <p>
-        We look forward to celebrating
-        this beautiful occasion with you.
+        Wedding Time
+      </p>
+
+      <p>
+        Your presence and blessings
+        will make our celebration
+        truly special.
       </p>
 
     </div>
 
-  </section>
+  </div>
 
-  <footer>
-    With love and warm wishes
-    <br>
-    We can't wait to celebrate with you!
-  </footer>
+</section>
+
+
+<!-- VENUE -->
+
+<section class="venue-section">
+
+  <div class="venue-card">
+
+    <p class="small">
+      Join Us At
+    </p>
+
+    <h2>
+      The Wedding Venue
+    </h2>
+
+    <p>
+      Venue Name
+    </p>
+
+    <p>
+      Complete Venue Address
+    </p>
+
+    <a
+      class="button"
+      href="https://maps.google.com"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      View Location
+    </a>
+
+  </div>
+
+</section>
+
+
+<!-- CLOSING -->
+
+<section class="closing-section">
+
+  <div class="closing-card">
+
+    <h2>
+      A Celebration of Love
+    </h2>
+
+    <p>
+      With the blessings of our elders
+      and the love of our families,
+      we begin our forever.
+    </p>
+
+    <p>
+      We look forward to celebrating
+      this beautiful occasion with you.
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+  With Love And Warm Wishes
+
+  <br><br>
+
+  We Can't Wait To Celebrate With You!
+
+</footer>
 
 </main>
 
+
 <script>
+
 function openInvitation() {
+
   document.getElementById("cover").style.display = "none";
 
   const invitation = document.getElementById("invitation");
 
   invitation.classList.remove("hidden");
+
   invitation.classList.add("fade");
 
   window.scrollTo(0, 0);
+
 }
+
 </script>
 
 </body>
